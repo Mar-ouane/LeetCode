@@ -1,7 +1,7 @@
 class Solution:
     def containsDuplicate(self, nums: list[int]) -> bool:
-        sett = set(nums)
-        return len(sett) != len(nums)
+        s = set(nums)
+        return len(s) != len(nums)
              
 
         
