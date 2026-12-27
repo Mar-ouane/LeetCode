@@ -20,6 +20,7 @@ This repo is dedicated to sharing my solved LeetCode problems, primarily in **Py
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Mar-ouane/LeetCode/tree/master/0011-container-with-most-water) |
+| [0217-contains-duplicate](https://github.com/Mar-ouane/LeetCode/tree/master/0217-contains-duplicate) |
 ## Two Pointers
 |  |
 | ------- |
@@ -28,4 +29,12 @@ This repo is dedicated to sharing my solved LeetCode problems, primarily in **Py
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Mar-ouane/LeetCode/tree/master/0011-container-with-most-water) |
+## Hash Table
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/Mar-ouane/LeetCode/tree/master/0217-contains-duplicate) |
+## Sorting
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/Mar-ouane/LeetCode/tree/master/0217-contains-duplicate) |
 <!---LeetCode Topics End-->
