@@ -21,6 +21,7 @@ This repo is dedicated to sharing my solved LeetCode problems, primarily in **Py
 | ------- |
 | [0001-two-sum](https://github.com/Mar-ouane/LeetCode/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/Mar-ouane/LeetCode/tree/master/0011-container-with-most-water) |
+| [0049-group-anagrams](https://github.com/Mar-ouane/LeetCode/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/Mar-ouane/LeetCode/tree/master/0217-contains-duplicate) |
 ## Two Pointers
 |  |
@@ -34,15 +35,18 @@ This repo is dedicated to sharing my solved LeetCode problems, primarily in **Py
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Mar-ouane/LeetCode/tree/master/0001-two-sum) |
+| [0049-group-anagrams](https://github.com/Mar-ouane/LeetCode/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/Mar-ouane/LeetCode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Mar-ouane/LeetCode/tree/master/0242-valid-anagram) |
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/Mar-ouane/LeetCode/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/Mar-ouane/LeetCode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Mar-ouane/LeetCode/tree/master/0242-valid-anagram) |
 ## String
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/Mar-ouane/LeetCode/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/Mar-ouane/LeetCode/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
