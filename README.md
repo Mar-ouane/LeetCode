@@ -19,6 +19,7 @@ This repo is dedicated to sharing my solved LeetCode problems, primarily in **Py
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Mar-ouane/LeetCode/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/Mar-ouane/LeetCode/tree/master/0011-container-with-most-water) |
 | [0217-contains-duplicate](https://github.com/Mar-ouane/LeetCode/tree/master/0217-contains-duplicate) |
 ## Two Pointers
@@ -32,6 +33,7 @@ This repo is dedicated to sharing my solved LeetCode problems, primarily in **Py
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Mar-ouane/LeetCode/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/Mar-ouane/LeetCode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Mar-ouane/LeetCode/tree/master/0242-valid-anagram) |
 ## Sorting
